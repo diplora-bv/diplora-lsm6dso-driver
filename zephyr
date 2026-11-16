@@ -1,0 +1,6 @@
+name: diplora-lsm6dso-driver
+build: 
+    cmake: .
+    kconfig: kconfig
+    settings:
+        dts_root: .
